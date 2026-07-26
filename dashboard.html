@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SecureVault Dashboard</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+</head>
+
+<body class="dashboard-body">
+
+    <div class="sidebar">
+
+        <h2>🔐 SecureVault</h2>
+
+        <ul>
+
+            <li class="active">🏠 Dashboard</li>
+
+            <li id="vaultBtn">🔑 Password Vault</li>
+
+            <li>🛡 Security Center</li>
+
+            <li>⚙ Settings</li>
+
+            <li id="logoutBtn">🚪 Logout</li>
+
+        </ul>
+
+    </div>
+
+    <div class="main">
+
+        <header>
+
+            <h1>
+
+                Welcome,
+
+                <span id="userName">
+
+                    User
+
+                </span>
+
+                👋
+
+            </h1>
+
+        </header>
+
+        <div class="cards">
+
+            <div class="card dashboard-card">
+
+                <h3>Security Score</h3>
+
+                <h2>96%</h2>
+
+            </div>
+
+            <div class="card dashboard-card">
+
+                <h3>Passwords Saved</h3>
+
+                <h2 id="passwordCount">
+
+                    0
+
+                </h2>
+
+            </div>
+
+            <div class="card dashboard-card">
+
+                <h3>MFA Status</h3>
+
+                <h2>
+
+                    Enabled
+
+                </h2>
+
+            </div>
+
+            <div class="card dashboard-card warning">
+
+                <h3>Weak Passwords</h3>
+
+                <h2>1</h2>
+
+            </div>
+
+        </div>
+
+        <div class="activity">
+
+            <h2>
+
+                Recent Activity
+
+            </h2>
+
+            <ul>
+
+                <li>✅ Gmail password added</li>
+
+                <li>✅ Amazon password updated</li>
+
+                <li>🔒 MFA Enabled</li>
+
+                <li>🛡 Last Login Successful</li>
+
+            </ul>
+
+        </div>
+
+        <div class="login-history">
+
+            <h2>
+
+                Login History
+
+            </h2>
+
+            <ul id="loginHistory">
+
+                <!-- login entries injected by Js/app.js -->
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <script src="Js/app.js"></script>
+
+</body>
+
+</html>

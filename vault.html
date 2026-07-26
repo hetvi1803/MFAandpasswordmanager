@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Vault</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+</head>
+
+<body class="dashboard-body">
+
+    <div class="sidebar">
+
+        <h2>🔐 SecureVault</h2>
+
+        <ul>
+
+            <li id="dashboardBtn">🏠 Dashboard</li>
+
+            <li class="active">🔑 Password Vault</li>
+
+            <li>🛡 Security Center</li>
+
+            <li>⚙ Settings</li>
+
+            <li id="logoutBtn">🚪 Logout</li>
+
+        </ul>
+
+    </div>
+
+    <div class="main">
+
+        <header class="vault-header">
+
+            <h1>Password Vault 🔑</h1>
+
+            <button id="addPasswordBtn">
+
+                + Add Password
+
+            </button>
+
+        </header>
+
+        <div class="search-box">
+
+            <input type="text" id="searchInput" placeholder="Search Website...">
+
+        </div>
+
+        <div id="passwordContainer" class="password-grid">
+
+        </div>
+
+        <!-- Add Password Modal -->
+
+        <div id="passwordModal" class="modal">
+
+            <div class="modal-content">
+
+                <h2>Add New Password</h2>
+
+                <input type="text" id="website" placeholder="Website">
+
+                <input type="text" id="username" placeholder="Username">
+
+                <input type="password" id="password" placeholder="Password">
+
+                <select id="category">
+
+                    <option>Social</option>
+
+                    <option>Banking</option>
+
+                    <option>Work</option>
+
+                    <option>Shopping</option>
+
+                    <option>Others</option>
+
+                </select>
+
+                <div class="modal-buttons">
+
+                    <button id="cancelBtn">
+
+                        Cancel
+
+                    </button>
+
+                    <button id="saveBtn">
+
+                        Save Password
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <script src="Js/vault.js"></script>
+
+</body>
+
+</html>
